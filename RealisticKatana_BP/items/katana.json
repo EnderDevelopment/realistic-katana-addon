@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "realistic_katana:katana",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.sword"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "item.realistic_katana.katana"
+      },
+      "minecraft:icon": {
+        "texture": "katana"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:allow_off_hand": false,
+      "minecraft:durability": {
+        "max_durability": 720
+      },
+      "minecraft:damage": 9,
+      "minecraft:enchantable": {
+        "slot": "sword",
+        "value": 14
+      },
+      "minecraft:cooldown": {
+        "category": "realistic_katana_attack",
+        "duration": 0.35
+      },
+      "minecraft:weapon": {
+        "damage": 9,
+        "durability_damage": 1
+      }
+    }
+  }
+}
